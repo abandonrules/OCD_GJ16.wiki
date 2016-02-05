@@ -1,6 +1,8 @@
 Welcome to the OCD_GJ16 wiki!
 
 resources
-[from game jam to mobile and firefox os](https://hacks.mozilla.org/2015/12/from-game-jam-to-mobile-and-firefox-os/)
-[basic follow](http://phaser.io/examples/v2/camera/basic-follow)
-[basic game design](http://www.lessmilk.com/game-design-1/)
+* [from game jam to mobile and firefox os](https://hacks.mozilla.org/2015/12/from-game-jam-to-mobile-and-firefox-os/)
+
+* [basic follow](http://phaser.io/examples/v2/camera/basic-follow)
+
+* [basic game design](http://www.lessmilk.com/game-design-1/)
