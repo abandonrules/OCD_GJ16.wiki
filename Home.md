@@ -1,10 +1,4 @@
 Welcome to the OCD_GJ16 wiki!
+Our plans are to convert this game from gamemaker to a full html5 game. It will run on mobile, and desktop. 
+You should be able to use a controller or keyboard to control it. 
 
-resources
-* [from game jam to mobile and firefox os](https://hacks.mozilla.org/2015/12/from-game-jam-to-mobile-and-firefox-os/)
-
-* [basic follow](http://phaser.io/examples/v2/camera/basic-follow)
-
-* [basic game design](http://www.lessmilk.com/game-design-1/)
-
-* [js examples](http://threejs.org/examples/#webgl_buffergeometry)
