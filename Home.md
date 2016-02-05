@@ -6,3 +6,5 @@ resources
 * [basic follow](http://phaser.io/examples/v2/camera/basic-follow)
 
 * [basic game design](http://www.lessmilk.com/game-design-1/)
+
+* [js examples](http://threejs.org/examples/#webgl_buffergeometry)
