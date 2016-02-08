@@ -6,3 +6,5 @@ resources
 * [basic game design](http://www.lessmilk.com/game-design-1/)
 
 * [js examples](http://threejs.org/examples/#webgl_buffergeometry)
+
+* [simple reddit game] (http://m.askforgametask.com/games/cover/)
