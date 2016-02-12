@@ -8,3 +8,7 @@ resources
 * [js examples](http://threejs.org/examples/#webgl_buffergeometry)
 
 * [simple reddit game] (http://m.askforgametask.com/games/cover/)
+
+* [mansion plans]( http://digitalcollections.nypl.org/collections/apartment-houses-of-the-metropolis#/?tab=about&scroll=18 )
+
+* [mansion-maniac]( http://publicdomain.nypl.org/mansion-maniac/ )
