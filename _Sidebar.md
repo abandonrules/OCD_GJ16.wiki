@@ -11,4 +11,4 @@ resources
 
 * [mansion plans]( http://digitalcollections.nypl.org/collections/apartment-houses-of-the-metropolis#/?tab=about&scroll=18 )
 
-* [mansion-maniac]( http://publicdomain.nypl.org/mansion-maniac/ )
+* [mansion-maniac]( https://github.com/nypl-publicdomain/mansion-maniac )
