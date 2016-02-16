@@ -12,3 +12,5 @@ resources
 * [mansion plans]( http://digitalcollections.nypl.org/collections/apartment-houses-of-the-metropolis#/?tab=about&scroll=18 )
 
 * [mansion-maniac]( https://github.com/nypl-publicdomain/mansion-maniac )
+
+* [raycasting ] (http://www.emanueleferonato.com/2014/10/21/phaser-tutorial-how-to-create-an-html5-survival-horror-game-in-6-easy-steps/)
