@@ -14,3 +14,5 @@ resources
 * [mansion-maniac]( https://github.com/nypl-publicdomain/mansion-maniac )
 
 * [raycasting ] (http://www.emanueleferonato.com/2014/10/21/phaser-tutorial-how-to-create-an-html5-survival-horror-game-in-6-easy-steps/)
+
+*[compair different languages] (http://www.photonstorm.com/html5/the-reality-of-html5-game-development-and-making-money-from-it)
